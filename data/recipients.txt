@@ -1,0 +1,4 @@
+# Формат: email;Имя
+# Для проверки подставьте свои реальные адреса
+ivanov.kirill@mail.ru;Кирилл
+kristina.samoilova@yandex.ru;Кристина

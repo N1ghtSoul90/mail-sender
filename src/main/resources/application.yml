@@ -1,0 +1,34 @@
+spring:
+  main:
+    web-application-type: none
+    banner-mode: off
+  mail:
+    host: smtp.yandex.ru
+    port: 465
+    protocol: smtp
+    default-encoding: UTF-8
+    properties:
+      mail:
+        smtp:
+          auth: true
+          ssl:
+            enable: true
+          connectiontimeout: 15000
+          timeout: 15000
+          writetimeout: 15000
+
+logging:
+  level:
+    root: WARN
+    ru.course.mailer: INFO
+  pattern:
+    console: "%msg%n"
+
+app:
+  from-name: Сервис информирования
+  subject: Информационное сообщение
+  greeting: "Добрый день, {name}!"
+  delay-ms: 2000
+  recipients-file: data/recipients.txt
+  message-file: data/message.txt
+  credentials-file: data/credentials.enc

@@ -1,0 +1,6 @@
+target/
+*.iml
+.idea/
+.direnv/
+# Зашифрованные учётные данные не коммитим
+data/credentials.enc
